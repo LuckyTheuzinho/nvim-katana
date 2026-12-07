@@ -55,3 +55,16 @@ vim.keymap.set("n", "<leader>fc", builtin.commands, {
 vim.keymap.set("n", "<leader>fh", builtin.help_tags, {
     desc = "Help tags"
 })
+
+-- Buffers(Bufferline) -----------------------------
+
+-- Próximo buffer
+vim.keymap.set("n", "<Tab>", "<cmd>BufferLineCycleNext<CR>")
+-- Buffer anterior
+vim.keymap.set("n", "<S-Tab>", "<cmd>BufferLineCyclePrev<CR>")
+-- Fechar buffer atual
+vim.keymap.set("n", "<leader>w", "<cmd>bdelete<CR>")
+-- Ir para buffer específico
+vim.keymap.set("n", "<leader>1", "<cmd>BufferLineGoToBuffer 1<CR>")
+vim.keymap.set("n", "<leader>2", "<cmd>BufferLineGoToBuffer 2<CR>")
+vim.keymap.set("n", "<leader>3", "<cmd>BufferLineGoToBuffer 3<CR>")
