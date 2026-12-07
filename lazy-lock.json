@@ -1,0 +1,4 @@
+{
+  "lazy.nvim": { "branch": "main", "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97" },
+  "moonbow.nvim": { "branch": "master", "commit": "d70cb8eeb8e1b48074c4bb66c7892068740cc595" }
+}
