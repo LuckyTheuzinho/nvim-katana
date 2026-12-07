@@ -17,3 +17,7 @@ vim.keymap.set("i", "<C-M-Space>", "<Home>")
 
 vim.keymap.set("v", "c", '"+y')
 
+-- Neo-tree
+vim.keymap.set("n", "<leader>e", "<cmd>Neotree toggle<cr>", {
+    desc = "Abrir explorador de arquivos"
+})
