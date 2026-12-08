@@ -13,7 +13,11 @@ return {
 		window = {
       position = "left",
       width = 25,
-	  },
+	    mappings = {
+        ["h"] = "close_node",
+        ["l"] = "open",
+      },
+    },
 	    
 		filesystem = {
       filtered_items = {
