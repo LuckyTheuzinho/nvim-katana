@@ -11,15 +11,16 @@ Build fortemente inspirada em(https://github.com/arturgoms/nvim)
     - Autopairs -> Fecha parenteses, aspas...
     - Bufferline -> Gerencia buffers
     - Comment -> Funcionalidades para comentários
-    - lsp -> Base para servidores de linguagem
+    - Lsp -> Base para servidores de linguagem
     - Cmp -> Motor de completion
-    - treesitter -> Instalar os parses das linguagens
-    - snacks -> Explorer
-    - noice -> Melhor barra de comando
-    - notify -> notificador
-    - telescope -> Fuzzy finder
-    - whichkey -> Exibe keybinds
+    - Treesitter -> Instalar os parses das linguagens
+    - Snacks -> File Explorer
+    - Noice -> Melhor barra de comando
+    - Notify -> notificador
+    - Telescope -> Fuzzy finder
+    - Whichkey -> Exibe keybinds
+    - Toggle-term -> Terminal integrado ao nvim
 ### Aparência
     - [Alpha](https://gihub.com/goolord/alpha.nvim) -> Dashboard
-    - lualine -> Statusline
-    - mini-icons -> Icones adicionais
+    - Lualine -> Statusline
+    - Mini-icons -> Icones adicionais

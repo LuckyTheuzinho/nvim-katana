@@ -4,6 +4,7 @@ return {
   priority = 1000,
   lazy = false,
   opts = {
+   --terminal = {},
     explorer = {
       enabled = true,
       replace_netrw = true,
@@ -14,7 +15,7 @@ return {
      sources = {
        explorer = {
          hidden = true,
-         ignored = true,
+         ignored = false,
        layout = {
          preset = "sidebar",
          preview = false,

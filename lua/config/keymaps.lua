@@ -29,6 +29,7 @@ end, {
 vim.keymap.set("n", "<A-w>", "<C-w>w", {
     desc = "Alternar entre janelas"
 })
+
 -- Telescope ----------------------
 
 local builtin = require("telescope.builtin")
