@@ -1,10 +1,10 @@
 -- My keymaps --------------------
 
 -- Lidando com os arquivos
-vim.keymap.set("i", "fj", "<ESC>")
-vim.keymap.set("n", ";", "<S-:>")
-vim.keymap.set("n", "ss", ":w<CR>")
-vim.keymap.set("n", "sd", ":wq<CR>")
+vim.keymap.set("i", "fj", "<ESC>", {desc = "Sair do modo Insert para o Normal"})
+vim.keymap.set("n", ";", "<S-:>", { desc = "A tecla ; ativa a Cmdline"})
+vim.keymap.set("n", "ss", ":w<CR>", { desc = "Salvar"})
+vim.keymap.set("n", "sd", ":wq<CR>", { desc = "Salvar e sair"})
 vim.keymap.set("n", "q", ":q<CR>", { desc = "Sair"})
 vim.keymap.set("n", "qq", ":q!<CR>", { desc = "Sair sem salvar"})
 -- Navegação
@@ -13,8 +13,8 @@ vim.keymap.set("i", "<M-m>", "<Down>")
 vim.keymap.set("i", "<M-,>", "<Up>")
 vim.keymap.set("i", "<M-.>", "<Right>")
 -- Início e fim de linha
-vim.keymap.set("i", "<M-Space>", "<End>", { desc = "Final da linha"})
-vim.keymap.set("n", "<M-Space>", "<End>", { desc = "Início da linha"})
+vim.keymap.set("i", "<M-Space>", "<End>")
+vim.keymap.set("n", "<M-Space>", "<End>")
 vim.keymap.set("i", "<C-M-Space>", "<Home>")
 vim.keymap.set("n", "<C-M-Space>", "<Home>")
 -- Copiar da clipboard
@@ -24,7 +24,7 @@ vim.keymap.set("v", "c", '"+y')
 vim.keymap.set("n", "<leader>e", function()
   Snacks.explorer()
 end, {
-    desc = "Abrir explorador"
+    desc = "Explorer"
 })
 vim.keymap.set("n", "<A-w>", "<C-w>w", {
     desc = "Alternar entre janelas"

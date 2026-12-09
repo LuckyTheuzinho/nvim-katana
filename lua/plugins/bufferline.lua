@@ -6,19 +6,19 @@ return {
     "nvim-tree/nvim-web-devicons",
   },
   config = function()
-    require("bufferline").setup({
-      options = {
-        offsets = {
-          {
-            filetype = "snacks_layout_box",
-            text = "",
-            highlight = "Directory",
-            separator = true,
-            text_align = "left",
-          },
+  require("bufferline").setup({
+    options = {
+      offsets = {
+        {
+        filetype = "snacks_layout_box",
+        text = "",
+        highlight = "Directory",
+        separator = true,
+         text_align = "left",
         },
       },
-    })
+    },
+  })
   end,
   },
 }
