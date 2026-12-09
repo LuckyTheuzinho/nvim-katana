@@ -67,7 +67,7 @@ vim.keymap.set("n", "<Tab>", "<cmd>BufferLineCycleNext<CR>")
 -- Buffer anterior
 vim.keymap.set("n", "<S-Tab>", "<cmd>BufferLineCyclePrev<CR>")
 -- Fechar buffer atual
-vim.keymap.set("n", "<leader>d", "<cmd>bdelete<CR>", {
+vim.keymap.set("n", "<leader>d", "<cmd>bp | bd #<CR>", {
   desc = "Fecha o buffer"
 })
 -- Ir para buffer específico
