@@ -1,20 +1,20 @@
 -- My keymaps --------------------
 
 -- Lidando com os arquivos
-vim.keymap.set("i", "zx", "<ESC>")
+vim.keymap.set("i", "fj", "<ESC>")
 vim.keymap.set("n", ";", "<S-:>")
 vim.keymap.set("n", "ss", ":w<CR>")
 vim.keymap.set("n", "sd", ":wq<CR>")
-vim.keymap.set("n", "q", ":q<CR>")
-vim.keymap.set("n", "qw", ":q!<CR>")
+vim.keymap.set("n", "q", ":q<CR>", { desc = "Sair"})
+vim.keymap.set("n", "qq", ":q!<CR>", { desc = "Sair sem salvar"})
 -- Navegação
 vim.keymap.set("i", "<M-n>", "<Left>")
 vim.keymap.set("i", "<M-m>", "<Down>")
 vim.keymap.set("i", "<M-,>", "<Up>")
 vim.keymap.set("i", "<M-.>", "<Right>")
 -- Início e fim de linha
-vim.keymap.set("i", "<M-Space>", "<End>")
-vim.keymap.set("n", "<M-Space>", "<End>")
+vim.keymap.set("i", "<M-Space>", "<End>", { desc = "Final da linha"})
+vim.keymap.set("n", "<M-Space>", "<End>", { desc = "Início da linha"})
 vim.keymap.set("i", "<C-M-Space>", "<Home>")
 vim.keymap.set("n", "<C-M-Space>", "<Home>")
 -- Copiar da clipboard
@@ -24,7 +24,9 @@ vim.keymap.set("v", "c", '"+y')
 vim.keymap.set("n", "<leader>e", "<cmd>Neotree toggle<cr>", {
     desc = "Abrir explorador de arquivos"
 })
-
+vim.keymap.set("n", "<A-w>", "<C-w>w", {
+    desc = "Alternar entre janelas"
+})
 -- Telescope ----------------------
 
 local builtin = require("telescope.builtin")
@@ -60,24 +62,21 @@ vim.keymap.set("n", "<leader>fh", builtin.help_tags, {
 })
 
 -- Buffers(Bufferline) -----------------------------
-
 -- Próximo buffer
 vim.keymap.set("n", "<Tab>", "<cmd>BufferLineCycleNext<CR>")
 -- Buffer anterior
 vim.keymap.set("n", "<S-Tab>", "<cmd>BufferLineCyclePrev<CR>")
 -- Fechar buffer atual
-vim.keymap.set("n", "<leader>w", "<cmd>bdelete<CR>")
+vim.keymap.set("n", "<leader>d", "<cmd>bdelete<CR>", {
+  desc = "Fecha o buffer"
+})
 -- Ir para buffer específico
-vim.keymap.set("n", "<leader>1", "<cmd>BufferLineGoToBuffer 1<CR>")
-vim.keymap.set("n", "<leader>2", "<cmd>BufferLineGoToBuffer 2<CR>")
-vim.keymap.set("n", "<leader>3", "<cmd>BufferLineGoToBuffer 3<CR>")
+vim.keymap.set("n", "<leader>1", "<cmd>Go To Buffer 1<CR>")
+vim.keymap.set("n", "<leader>2", "<cmd>Go To Buffer 2<CR>")
+vim.keymap.set("n", "<leader>3", "<cmd>Go To Buffer 3<CR>")
 
 -- Whichkey
 local wk = require("which-key")
 wk.add({
     { "<leader>f", group = "Find" },
-    { "<leader>b", group = "Buffers" },
-    { "<leader>e", group = "Explorer" },
-    { "<leader>w", group = "Close buffer" },
-    { "<leader>q", group = "Quit" },
 })
