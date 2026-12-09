@@ -20,9 +20,11 @@ vim.keymap.set("n", "<C-M-Space>", "<Home>")
 -- Copiar da clipboard
 vim.keymap.set("v", "c", '"+y')
 
--- Neo-tree --------------
-vim.keymap.set("n", "<leader>e", "<cmd>Neotree toggle<cr>", {
-    desc = "Abrir explorador de arquivos"
+-- Snacks(Eplorer) --------------
+vim.keymap.set("n", "<leader>e", function()
+  Snacks.explorer()
+end, {
+    desc = "Abrir explorador"
 })
 vim.keymap.set("n", "<A-w>", "<C-w>w", {
     desc = "Alternar entre janelas"

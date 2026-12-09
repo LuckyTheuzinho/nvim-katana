@@ -10,7 +10,7 @@ return {
       options = {
         offsets = {
           {
-            filetype = "neo-tree",
+            filetype = "snacks_layout_box",
             text = "",
             highlight = "Directory",
             separator = true,

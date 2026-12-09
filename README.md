@@ -14,7 +14,7 @@ Build fortemente inspirada em(https://github.com/arturgoms/nvim)
     - lsp -> Base para servidores de linguagem
     - Cmp -> Motor de completion
     - treesitter -> Instalar os parses das linguagens
-    - neotree -> Explorer
+    - snacks -> Explorer
     - noice -> Melhor barra de comando
     - notify -> notificador
     - telescope -> Fuzzy finder
