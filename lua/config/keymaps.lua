@@ -3,8 +3,10 @@
 -- Lidando com os arquivos
 vim.keymap.set("i", "fj", "<ESC>", {desc = "Sair do modo Insert para o Normal"})
 vim.keymap.set("n", ";", "<S-:>", { desc = "A tecla ; ativa a Cmdline"})
+
 vim.keymap.set("n", "ss", ":w<CR>", { desc = "Salvar"})
 vim.keymap.set("n", "sd", ":wq<CR>", { desc = "Salvar e sair"})
+vim.keymap.set("n", "sc", "<cmd>w<CR><cmd>ToggleTerm<CR>", { desc = "Salva e abre o ToggleTerm"})
 vim.keymap.set("n", "q", ":q<CR>", { desc = "Sair"})
 vim.keymap.set("n", "qq", ":q!<CR>", { desc = "Sair sem salvar"})
 -- Navegação

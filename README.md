@@ -9,7 +9,11 @@ nessa build, há somente a integração dele, e não a instalação(Seria pelo M
 ## Imagens
 
 ![img1](https://github.com/LuckyTheuzinho/nvim-katana/blob/main/Images/katana1.png)
+
+---
 ![img2](https://github.com/LuckyTheuzinho/nvim-katana/blob/main/Images/katana2.png)
+
+---
 ![img3](https://github.com/LuckyTheuzinho/nvim-katana/blob/main/Images/katana3.png)
 ## Plugins
 ### Funcionalidades 
