@@ -1,7 +1,7 @@
 ----------------NVIM-KATANA--------------------
 Um Neovim compacto, simples, enxuto e prático.
 
-O princípio dessa build é ser o primeiro contado de alguém com lazy.nvim. 
+O princípio dessa build é ser o primeiro contado de alguém com nvim/lazy.nvim. 
 Build fortemente inspirada em(https://github.com/arturgoms/nvim)
 
 IMPORTANTE(Para javeiros) - O jdtls foi instalado por fora(Usei o yay por exemplo). Por isso,
