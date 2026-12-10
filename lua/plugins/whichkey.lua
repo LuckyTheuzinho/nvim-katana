@@ -3,7 +3,7 @@ return {
   "folke/which-key.nvim",
     event = "VeryLazy",
     opts = {
-      delay = 280,
+      delay = 140,
       preset = "helix",
     },
   },
