@@ -17,8 +17,8 @@ nessa build, há somente a integração dele, e não a instalação(Seria pelo M
 - [Cmp](https://github.com/hrsh7th/nvim-cmp) -> Motor de completion
 - [Treesitter](https://github.com/nvim-treesitter/nvim-treesitter) -> Instalar os parses das linguagens
 - [Snacks](https://github.com/folke/snacks.nvim) -> File Explorer
-- [Noice](https://github.com/folke/noice.nvim) -> Melhor barra de comando
-- [Notify](https://github.com/rcarriga/nvim-notify) -> notificador
+- [Noice](https://github.com/folke/noice.nvim) -> Melhora barra de comando
+- [Notify](https://github.com/rcarriga/nvim-notify) -> "Central" de notificações
 - [Telescope](https://github.com/nvim-telescope/telescope.nvim) -> Fuzzy finder
 - [Whichkey](https://github.com/folke/which-key.nvim) -> Exibe keybinds
 - [Toggle-term](https://github.com/akinsho/toggleterm.nvim) -> Terminal integrado ao nvim
