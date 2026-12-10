@@ -26,9 +26,7 @@ vim.keymap.set("n", "<leader>e", function()
 end, {
     desc = "Explorer"
 })
-vim.keymap.set("n", "<A-w>", "<C-w>w", {
-    desc = "Alternar entre janelas"
-})
+----
 
 -- Telescope ----------------------
 
