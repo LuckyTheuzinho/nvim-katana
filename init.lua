@@ -9,4 +9,3 @@ vim.g.maplocalleader = " "
 require("config.lazy")
 require("config.keymaps")
 require("config.options")
-require("autocmds.autocompiler")
