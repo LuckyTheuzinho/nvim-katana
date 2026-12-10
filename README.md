@@ -1,12 +1,16 @@
-----------------NVIM-KATANA--------------------
-Um Neovim compacto, simples, enxuto e prático.
+##            ----NVIM-KATANA----
+### Um Neovim *compacto, simples, enxuto e prático.*
 
 O princípio dessa build é ser o primeiro contado de alguém com nvim/lazy.nvim. 
 Build fortemente inspirada em(https://github.com/arturgoms/nvim)
 
 IMPORTANTE(Para javeiros) - O jdtls foi instalado por fora(Usei o yay por exemplo). Por isso,
 nessa build, há somente a integração dele, e não a instalação(Seria pelo Mason, mas da o erro Not found).
+## Imagens
 
+![img1](https://github.com/LuckyTheuzinho/nvim-katana/blob/main/Images/katana1.png)
+![img2](https://github.com/LuckyTheuzinho/nvim-katana/blob/main/Images/katana2.png)
+![img3](https://github.com/LuckyTheuzinho/nvim-katana/blob/main/Images/katana3.png)
 ## Plugins
 ### Funcionalidades 
 
